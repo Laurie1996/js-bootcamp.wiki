@@ -22,7 +22,10 @@ npmjs.com ==>  grootste packages site
 
 pwd huidige locatie 
 cd (naam van de map) navigeren naar een map
+
 ls alle mappen die in die map zitten 
+
+
 cd .. ga naar de bovenliggende map 
 
 Node project starten 
